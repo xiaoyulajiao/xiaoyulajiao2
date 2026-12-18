@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="穿书开挂系统 - 选择小说世界，绑定专属系统，开启你的开挂人生">
+  <title>穿书开挂系统 · 天机卷</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-selecting">
+  <svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true">
+    <symbol id="icon-spark" viewBox="0 0 24 24">
+      <path d="M12 2.25c.35 4.6 2.9 7.15 7.5 7.5-4.6.35-7.15 2.9-7.5 7.5-.35-4.6-2.9-7.15-7.5-7.5 4.6-.35 7.15-2.9 7.5-7.5Z" fill="currentColor"/>
+      <path d="M19 15.5c.16 2.05 1.28 3.17 3.33 3.33-2.05.16-3.17 1.28-3.33 3.33-.16-2.05-1.28-3.17-3.33-3.33 2.05-.16 3.17-1.28 3.33-3.33Z" fill="currentColor" opacity=".55"/>
+    </symbol>
+    <symbol id="icon-chat" viewBox="0 0 24 24">
+      <path d="M20.5 11.5a8.5 8.5 0 0 1-8.5 8.5H4.2l1.55-2.65A8.5 8.5 0 1 1 20.5 11.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-trash" viewBox="0 0 24 24">
+      <path d="M4.5 7h15M9.2 7V4.9c0-.5.4-.9.9-.9h3.8c.5 0 .9.4.9.9V7M6.8 7l.75 12.1c.03.5.44.9.94.9h7.02c.5 0 .91-.4.94-.9L17.2 7M10 11v5M14 11v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24">
+      <path d="M4 7h16M4 12h16M4 17h11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24">
+      <path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+      <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24">
+      <rect x="9" y="9" width="11" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H6a2.5 2.5 0 0 0-2.5 2.5V13A2.5 2.5 0 0 0 6 15.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24">
+      <path d="m5 12.5 4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24">
+      <path d="M12 3 5 6v5.2c0 4.4 2.9 8.4 7 9.8 4.1-1.4 7-5.4 7-9.8V6l-7-3Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="m9 12 2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-compass" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="m15.8 8.2-2.1 5.5-5.5 2.1 2.1-5.5 5.5-2.1Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-flame" viewBox="0 0 24 24">
+      <path d="M13.2 2.6c.5 3.6-1.8 4.8-1.8 7.2 0 1.1.7 2 1.7 2.4-.1-1.9.9-3.2 2.3-4.3 2.3 1.9 3.7 4.3 3.7 6.8 0 3.3-2.9 6-6.4 6s-6.4-2.7-6.4-6c0-2.6 1.4-5 3.5-7.1.1 1.1.7 2 1.6 2.5.4-3 .7-5.7 1.8-7.5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-lotus" viewBox="0 0 24 24">
+      <path d="M12 20.5c-4.6 0-8.2-2.5-8.2-5.7 2.8 0 5.4.8 7.5 2.2-.8-2.8-.4-6.1 1.4-9.2 1.8 3.1 2.2 6.4 1.4 9.2 2.1-1.4 4.7-2.2 7.5-2.2 0 3.2-3.7 5.7-8.3 5.7h-1.3Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M12 17.2c-2.3-1.3-3.7-3.5-3.9-6.2M12 17.2c2.3-1.3 3.7-3.5 3.9-6.2" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-mountain" viewBox="0 0 24 24">
+      <path d="m3 19 6.2-10 3.2 5.1L15 10l6 9H3ZM7.7 12.2l1.5-2.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="17.5" cy="5.5" r="1.5" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-sword" viewBox="0 0 24 24">
+      <path d="m14.2 4.2 5.6-1.4-1.4 5.6L9 17.8l-2.8-2.8 8-10.8ZM5.2 15.8l3 3M3.8 19.2l1-1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <div class="aurora" aria-hidden="true">
+    <span class="aurora-blob blob-one"></span>
+    <span class="aurora-blob blob-two"></span>
+    <span class="aurora-blob blob-three"></span>
+    <span class="aurora-grid"></span>
+  </div>
+
+  <div class="ink-scene" aria-hidden="true">
+    <span class="ink-moon"></span>
+    <span class="ink-mist mist-one"></span>
+    <span class="ink-mist mist-two"></span>
+    <span class="ink-mist mist-three"></span>
+    <span class="dao-watermark">道</span>
+    <span class="vertical-script script-left">天地玄黄 · 宇宙洪荒</span>
+    <span class="vertical-script script-right">一念通天 · 万法归宗</span>
+    <svg class="mountain-range range-back" viewBox="0 0 1440 520" preserveAspectRatio="none">
+      <path d="M0 438 104 318 172 356 276 238 352 312 468 190 574 310 674 258 786 340 898 216 1008 324 1096 274 1212 362 1310 292 1440 366V520H0Z"/>
+    </svg>
+    <svg class="mountain-range range-front" viewBox="0 0 1440 520" preserveAspectRatio="none">
+      <path d="M0 486 86 414 178 452 286 360 392 438 510 368 624 446 738 398 846 466 958 382 1068 456 1182 408 1288 468 1372 420 1440 448V520H0Z"/>
+    </svg>
+    <div class="spirit-motes">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <div class="app-shell">
+    <span class="shell-corner corner-tl" aria-hidden="true"></span>
+    <span class="shell-corner corner-tr" aria-hidden="true"></span>
+    <span class="shell-corner corner-bl" aria-hidden="true"></span>
+    <span class="shell-corner corner-br" aria-hidden="true"></span>
+
+    <aside class="sidebar" id="sidebar" aria-label="穿越记录">
+      <div class="sidebar-head">
+        <a class="brand" href="#" id="brand-home" aria-label="穿书开挂系统首页">
+          <span class="brand-icon">
+            <svg class="icon"><use href="#icon-spark"></use></svg>
+          </span>
+          <span class="brand-copy">
+            <strong>穿书开挂</strong>
+            <em>SYSTEM ONLINE</em>
+          </span>
+        </a>
+        <button class="icon-button sidebar-close" id="sidebar-close" type="button" aria-label="关闭侧边栏">
+          <svg class="icon"><use href="#icon-close"></use></svg>
+        </button>
+      </div>
+
+      <button class="new-chat" id="new-chat" type="button">
+        <span class="new-chat-icon">
+          <svg class="icon"><use href="#icon-compass"></use></svg>
+        </span>
+        <span>重新穿越</span>
+        <kbd>Ctrl K</kbd>
+      </button>
+
+      <div class="history-head">
+        <span>天机录</span>
+        <span class="history-count" id="history-count">0</span>
+      </div>
+
+      <div class="history-list" id="history-list"></div>
+
+      <div class="history-empty" id="history-empty">
+        <svg class="icon"><use href="#icon-compass"></use></svg>
+        <p>天机未启</p>
+        <span>择一卷入世，开启你的命数</span>
+      </div>
+
+      <div class="sidebar-foot">
+        <div class="model-status">
+          <span class="model-pulse"></span>
+          <div class="model-copy">
+            <strong>天机系统</strong>
+            <span>DeepSeek-V4.1-Flash-1017</span>
+          </div>
+          <span class="model-tag">ON</span>
+        </div>
+        <div class="profile">
+          <div class="profile-avatar">宿</div>
+          <div class="profile-copy">
+            <strong>宿主</strong>
+            <span id="host-status">等待系统绑定</span>
+          </div>
+          <span class="profile-dot"></span>
+        </div>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <main class="main">
+      <div class="main-ink" aria-hidden="true">
+        <span class="main-moon"></span>
+        <span class="main-cloud main-cloud-one"></span>
+        <span class="main-cloud main-cloud-two"></span>
+        <span class="main-dao">道</span>
+        <svg class="main-mountains" viewBox="0 0 1000 360" preserveAspectRatio="none">
+          <path class="ridge-back" d="M0 316 92 232 170 268 268 164 352 248 456 142 552 240 646 196 748 270 846 186 934 252 1000 218V360H0Z"/>
+          <path class="ridge-front" d="M0 344 82 292 166 326 258 252 346 314 448 268 548 330 642 284 744 342 842 288 928 334 1000 302V360H0Z"/>
+        </svg>
+      </div>
+
+      <header class="topbar">
+        <button class="icon-button menu-button" id="menu-button" type="button" aria-label="打开侧边栏">
+          <svg class="icon"><use href="#icon-menu"></use></svg>
+        </button>
+
+        <div class="topbar-title">
+          <div class="title-line">
+            <span class="live-dot"></span>
+            <h2 id="conversation-title">穿书开挂系统</h2>
+          </div>
+          <p id="conversation-subtitle">天机已启 · 请择界入书</p>
+        </div>
+
+        <div class="topbar-actions">
+          <button class="model-chip world-switch-chip" id="world-switch" type="button" title="切换穿越世界" aria-label="切换穿越世界">
+            <svg class="icon"><use href="#icon-compass"></use></svg>
+            <span id="world-chip-text">未选择世界</span>
+          </button>
+        </div>
+      </header>
+
+      <section class="chat-scroll" id="chat-scroll">
+        <div class="welcome world-select" id="world-select">
+          <div class="welcome-visual" aria-hidden="true">
+            <span class="orbit orbit-one"></span>
+            <span class="orbit orbit-two"></span>
+            <span class="orbit orbit-three"></span>
+            <span class="welcome-orb">
+              <svg class="icon"><use href="#icon-compass"></use></svg>
+            </span>
+          </div>
+
+          <span class="eyebrow">
+            <span></span>
+            诸天万界 · 天机已启
+            <span></span>
+          </span>
+
+          <h1>择一界<br><span class="gradient-text">入此局</span></h1>
+          <p class="welcome-desc">天机卷已展开，请宿主择一卷入世。系统将以天道为棋，助你逆风翻盘、登临此界之巅。</p>
+
+          <div class="world-grid" id="world-grid">
+            <button class="world-card tone-doupo" type="button" data-world="doupo">
+              <span class="world-watermark">斗</span>
+              <span class="world-top">
+                <span class="world-emblem">
+                  <svg class="icon"><use href="#icon-flame"></use></svg>
+                </span>
+                <span class="world-no">壹</span>
+              </span>
+              <span class="world-content">
+                <span class="world-genre">斗气大陆 · 热血逆袭</span>
+                <strong>斗破苍穹</strong>
+                <small>异火焚天，三十年河东，三十年河西。</small>
+              </span>
+              <span class="world-enter">
+                进入此界
+                <svg class="icon"><use href="#icon-arrow-right"></use></svg>
+              </span>
+            </button>
+
+            <button class="world-card tone-zhuxian" type="button" data-world="zhuxian">
+              <span class="world-watermark">诛</span>
+              <span class="world-top">
+                <span class="world-emblem">
+                  <svg class="icon"><use href="#icon-lotus"></use></svg>
+                </span>
+                <span class="world-no">贰</span>
+              </span>
+              <span class="world-content">
+                <span class="world-genre">青云山 · 仙侠正魔</span>
+                <strong>诛仙</strong>
+                <small>天地不仁，以万物为刍狗。</small>
+              </span>
+              <span class="world-enter">
+                进入此界
+                <svg class="icon"><use href="#icon-arrow-right"></use></svg>
+              </span>
+            </button>
+
+            <button class="world-card tone-fanren" type="button" data-world="fanren">
+              <span class="world-watermark">凡</span>
+              <span class="world-top">
+                <span class="world-emblem">
+                  <svg class="icon"><use href="#icon-mountain"></use></svg>
+                </span>
+                <span class="world-no">叁</span>
+              </span>
+              <span class="world-content">
+                <span class="world-genre">天南修仙界 · 凡人流</span>
+                <strong>凡人修仙传</strong>
+                <small>没有逆天背景，只有步步为营。</small>
+              </span>
+              <span class="world-enter">
+                进入此界
+                <svg class="icon"><use href="#icon-arrow-right"></use></svg>
+              </span>
+            </button>
+
+            <button class="world-card tone-jianlai" type="button" data-world="jianlai">
+              <span class="world-watermark">剑</span>
+              <span class="world-top">
+                <span class="world-emblem">
+                  <svg class="icon"><use href="#icon-sword"></use></svg>
+                </span>
+                <span class="world-no">肆</span>
+              </span>
+              <span class="world-content">
+                <span class="world-genre">浩然天下 · 剑修文脉</span>
+                <strong>剑来</strong>
+                <small>我辈修士，当以剑问心。</small>
+              </span>
+              <span class="world-enter">
+                进入此界
+                <svg class="icon"><use href="#icon-arrow-right"></use></svg>
+              </span>
+            </button>
+          </div>
+
+          <p class="world-hint">一界一命数 · 入局不可回头 · 可随时切换世界</p>
+          <span class="world-seal" aria-hidden="true">天机</span>
+        </div>
+
+        <div class="message-list" id="message-list" aria-live="polite"></div>
+      </section>
+
+      <footer class="composer-area">
+        <div class="composer" id="composer">
+          <textarea
+            id="message-input"
+            rows="1"
+            maxlength="12000"
+            placeholder="向天机传音，下达你的指令..."
+            aria-label="输入消息"
+          ></textarea>
+          <div class="composer-bar">
+            <span class="composer-hint">
+              <kbd>Enter</kbd> 发送
+              <span class="hint-sep">·</span>
+              <kbd>Shift</kbd><span class="hint-plus">+</span><kbd>Enter</kbd> 换行
+            </span>
+            <button class="send-button" id="send-button" type="button" aria-label="发送消息" disabled>
+              <svg class="icon"><use href="#icon-arrow-up"></use></svg>
+            </button>
+          </div>
+        </div>
+        <p class="disclaimer">
+          <svg class="icon"><use href="#icon-shield"></use></svg>
+          天机推演 · 仅供娱乐
+        </p>
+      </footer>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="toast-icon">
+      <svg class="icon"><use href="#icon-check"></use></svg>
+    </span>
+    <span id="toast-message"></span>
+  </div>
+
+  <script src="js/axios.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

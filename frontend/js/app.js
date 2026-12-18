@@ -266,7 +266,7 @@
     const world = getWorld(conversation);
     const rounds = conversation.messages.filter((message) => message.role === 'user').length;
     elements.conversationTitle.textContent = conversation.title || world.name;
-    elements.conversationSubtitle.textContent = `《${world.name}》 · 共 ${rounds} 轮对话 · DeepSeek-V4.1-Flash-1017`;
+    elements.conversationSubtitle.textContent = `《${world.name}》 · 共 ${rounds} 轮对话 · DeepSeek-V4.1-Flash-1214`;
   }
 
   function scrollToBottom(behavior = 'smooth') {

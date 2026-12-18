@@ -18,7 +18,7 @@ load_dotenv(BACKEND_DIR / ".env")
 
 DEEPSEEK_API_KEY = os.getenv("DEEPSEEK_API_KEY", "").strip()
 DEEPSEEK_MODEL = os.getenv("DEEPSEEK_MODEL", "deepseek-flash").strip()
-DEEPSEEK_MODEL_LABEL = os.getenv("DEEPSEEK_MODEL_LABEL", "DeepSeek-V4.1-Flash-1017").strip()
+DEEPSEEK_MODEL_LABEL = os.getenv("DEEPSEEK_MODEL_LABEL", "DeepSeek-V4.1-Flash-1214").strip()
 DEEPSEEK_BASE_URL = os.getenv("DEEPSEEK_BASE_URL", "https://api.deepseek.com").rstrip("/")
 MAX_CONTEXT_CHARS = 50_000
 
